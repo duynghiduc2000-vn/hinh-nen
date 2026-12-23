@@ -76,6 +76,145 @@
           "dungLuong": 229191
         }
       ]
+    },
+    {
+      "id": "tvu-collect",
+      "ten": "T.Vũ Collect",
+      "anh": [
+        {
+          "id": "tvu-collector-01",
+          "ten": "T.Vũ Collector 1",
+          "anh": "tvu-collect/tvu-collector-01.jpg",
+          "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-01.jpg",
+          "dungLuong": 149194
+        },
+        {
+          "id": "tvu-collector-02",
+          "ten": "T.Vũ Collector 2",
+          "anh": "tvu-collect/tvu-collector-02.jpg",
+          "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-02.jpg",
+          "dungLuong": 265637
+        },
+        {
+          "id": "tvu-collector-03",
+          "ten": "T.Vũ Collector 3",
+          "anh": "tvu-collect/tvu-collector-03.jpg",
+          "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-03.jpg",
+          "dungLuong": 208088
+        },
+        {
+          "id": "tvu-collector-04",
+          "ten": "T.Vũ Collector 4",
+          "anh": "tvu-collect/tvu-collector-04.jpg",
+          "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-04.jpg",
+          "dungLuong": 300920
+        },
+        {
+          "id": "tvu-collector-05",
+          "ten": "T.Vũ Collector 5",
+          "anh": "tvu-collect/tvu-collector-05.jpg",
+          "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-05.jpg",
+          "dungLuong": 49073
+        },
+        {
+          "id": "tvu-collector-06",
+          "ten": "T.Vũ Collector 6",
+          "anh": "tvu-collect/tvu-collector-06.jpg",
+          "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-06.jpg",
+          "dungLuong": 223714
+        },
+        {
+          "id": "tvu-collector-07",
+          "ten": "T.Vũ Collector 7",
+          "anh": "tvu-collect/tvu-collector-07.jpg",
+          "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-07.jpg",
+          "dungLuong": 313718
+        },
+        {
+          "id": "tvu-collector-08",
+          "ten": "T.Vũ Collector 8",
+          "anh": "tvu-collect/tvu-collector-08.jpg",
+          "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-08.jpg",
+          "dungLuong": 204232
+        },
+        {
+          "id": "tvu-collector-09",
+          "ten": "T.Vũ Collector 9",
+          "anh": "tvu-collect/tvu-collector-09.jpg",
+          "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-09.jpg",
+          "dungLuong": 1066297
+        },
+        {
+          "id": "tvu-collector-10",
+          "ten": "T.Vũ Collector 10",
+          "anh": "tvu-collect/tvu-collector-10.jpg",
+          "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-10.jpg",
+          "dungLuong": 571426
+        },
+        {
+          "id": "tvu-collector-11",
+          "ten": "T.Vũ Collector 11",
+          "anh": "tvu-collect/tvu-collector-11.jpg",
+          "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-11.jpg",
+          "dungLuong": 564787
+        },
+        {
+          "id": "tvu-collector-12",
+          "ten": "T.Vũ Collector 12",
+          "anh": "tvu-collect/tvu-collector-12.jpg",
+          "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-12.jpg",
+          "dungLuong": 488756
+        },
+        {
+          "id": "tvu-collector-13",
+          "ten": "T.Vũ Collector 13",
+          "anh": "tvu-collect/tvu-collector-13.jpg",
+          "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-13.jpg",
+          "dungLuong": 202202
+        },
+        {
+          "id": "tvu-collector-14",
+          "ten": "T.Vũ Collector 14",
+          "anh": "tvu-collect/tvu-collector-14.jpg",
+          "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-14.jpg",
+          "dungLuong": 260044
+        },
+        {
+          "id": "tvu-collector-15",
+          "ten": "T.Vũ Collector 15",
+          "anh": "tvu-collect/tvu-collector-15.jpg",
+          "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-15.jpg",
+          "dungLuong": 313233
+        },
+        {
+          "id": "tvu-collector-16",
+          "ten": "T.Vũ Collector 16",
+          "anh": "tvu-collect/tvu-collector-16.jpg",
+          "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-16.jpg",
+          "dungLuong": 166742
+        },
+        {
+          "id": "tvu-collector-17",
+          "ten": "T.Vũ Collector 17",
+          "anh": "tvu-collect/tvu-collector-17.jpg",
+          "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-17.jpg",
+          "dungLuong": 133394
+        },
+        {
+          "id": "tvu-collector-18",
+          "ten": "T.Vũ Collector 18",
+          "anh": "tvu-collect/tvu-collector-18.jpg",
+          "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-18.jpg",
+          "dungLuong": 110579
+        },
+        {
+          "id": "tvu-collector-19",
+          "ten": "T.Vũ Collector 19",
+          "anh": "tvu-collect/tvu-collector-19.jpg",
+          "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-19.jpg",
+          "dungLuong": 64564
+        }
+      ]
     }
   ]
 }

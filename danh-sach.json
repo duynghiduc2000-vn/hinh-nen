@@ -1,0 +1,81 @@
+{
+  "phienBan": 1,
+  "chuDe": [
+    {
+      "id": "tet",
+      "ten": "Tết",
+      "anh": [
+        {
+          "id": "tet-goi-banh-chung",
+          "ten": "Gói bánh chưng",
+          "anh": "tet/goi-banh-chung.jpg",
+          "xemTruoc": "tet/xem-truoc/goi-banh-chung.jpg",
+          "dungLuong": 233039
+        },
+        {
+          "id": "tet-giao-thua",
+          "ten": "Đêm giao thừa",
+          "anh": "tet/giao-thua.jpg",
+          "xemTruoc": "tet/xem-truoc/giao-thua.jpg",
+          "dungLuong": 239552
+        },
+        {
+          "id": "tet-dung-cay-neu",
+          "ten": "Dựng cây nêu",
+          "anh": "tet/dung-cay-neu.jpg",
+          "xemTruoc": "tet/xem-truoc/dung-cay-neu.jpg",
+          "dungLuong": 260689
+        },
+        {
+          "id": "tet-chuc-tet",
+          "ten": "Chúc Tết",
+          "anh": "tet/chuc-tet.jpg",
+          "xemTruoc": "tet/xem-truoc/chuc-tet.jpg",
+          "dungLuong": 240614
+        },
+        {
+          "id": "tet-cho-xuan",
+          "ten": "Chợ xuân",
+          "anh": "tet/cho-xuan.jpg",
+          "xemTruoc": "tet/xem-truoc/cho-xuan.jpg",
+          "dungLuong": 256074
+        },
+        {
+          "id": "tet-banh-chung",
+          "ten": "Trông nồi bánh chưng",
+          "anh": "tet/banh-chung.jpg",
+          "xemTruoc": "tet/xem-truoc/banh-chung.jpg",
+          "dungLuong": 232051
+        },
+        {
+          "id": "tet-ban-tho",
+          "ten": "Bàn thờ ngày Tết",
+          "anh": "tet/ban-tho.jpg",
+          "xemTruoc": "tet/xem-truoc/ban-tho.jpg",
+          "dungLuong": 218956
+        },
+        {
+          "id": "tet-mua-lan",
+          "ten": "Múa lân",
+          "anh": "tet/mua-lan.jpg",
+          "xemTruoc": "tet/xem-truoc/mua-lan.jpg",
+          "dungLuong": 260287
+        },
+        {
+          "id": "tet-ong-do",
+          "ten": "Ông đồ",
+          "anh": "tet/ong-do.jpg",
+          "xemTruoc": "tet/xem-truoc/ong-do.jpg",
+          "dungLuong": 293987
+        },
+        {
+          "id": "tet-tat-nien",
+          "ten": "Cơm tất niên",
+          "anh": "tet/tat-nien.jpg",
+          "xemTruoc": "tet/xem-truoc/tat-nien.jpg",
+          "dungLuong": 229191
+        }
+      ]
+    }
+  ]
+}

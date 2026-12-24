@@ -213,6 +213,13 @@
           "anh": "tvu-collect/tvu-collector-19.jpg",
           "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-19.jpg",
           "dungLuong": 64564
+        },
+        {
+          "id": "tvu-collector-20",
+          "ten": "T.Vũ Collector 20",
+          "anh": "tvu-collect/tvu-collector-20.jpg",
+          "xemTruoc": "tvu-collect/xem-truoc/tvu-collector-20.jpg",
+          "dungLuong": 215243
         }
       ]
     }

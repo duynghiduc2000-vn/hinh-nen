@@ -222,6 +222,82 @@
           "dungLuong": 215243
         }
       ]
+    },
+    {
+      "id": "xiaomi-car",
+      "ten": "Xiaomi Car",
+      "anh": [
+        {
+          "id": "xiaomi-car-su7-1",
+          "ten": "SU7 1",
+          "anh": "xiaomi-car/su7-1.jpg",
+          "xemTruoc": "xiaomi-car/xem-truoc/su7-1.jpg",
+          "dungLuong": 321549
+        },
+        {
+          "id": "xiaomi-car-su7-2",
+          "ten": "SU7 2",
+          "anh": "xiaomi-car/su7-2.jpg",
+          "xemTruoc": "xiaomi-car/xem-truoc/su7-2.jpg",
+          "dungLuong": 437529
+        },
+        {
+          "id": "xiaomi-car-su7-ultra-1",
+          "ten": "SU7 Ultra 1",
+          "anh": "xiaomi-car/su7-ultra-1.jpg",
+          "xemTruoc": "xiaomi-car/xem-truoc/su7-ultra-1.jpg",
+          "dungLuong": 391340
+        },
+        {
+          "id": "xiaomi-car-su7-ultra-2",
+          "ten": "SU7 Ultra 2",
+          "anh": "xiaomi-car/su7-ultra-2.jpg",
+          "xemTruoc": "xiaomi-car/xem-truoc/su7-ultra-2.jpg",
+          "dungLuong": 583842
+        },
+        {
+          "id": "xiaomi-car-su7-ultra-3",
+          "ten": "SU7 Ultra 3",
+          "anh": "xiaomi-car/su7-ultra-3.jpg",
+          "xemTruoc": "xiaomi-car/xem-truoc/su7-ultra-3.jpg",
+          "dungLuong": 351605
+        },
+        {
+          "id": "xiaomi-car-su7-ultra-4",
+          "ten": "SU7 Ultra 4",
+          "anh": "xiaomi-car/su7-ultra-4.jpg",
+          "xemTruoc": "xiaomi-car/xem-truoc/su7-ultra-4.jpg",
+          "dungLuong": 366829
+        },
+        {
+          "id": "xiaomi-car-su7-ultra-5",
+          "ten": "SU7 Ultra 5",
+          "anh": "xiaomi-car/su7-ultra-5.jpg",
+          "xemTruoc": "xiaomi-car/xem-truoc/su7-ultra-5.jpg",
+          "dungLuong": 301486
+        },
+        {
+          "id": "xiaomi-car-yu7-1",
+          "ten": "YU7 1",
+          "anh": "xiaomi-car/yu7-1.jpg",
+          "xemTruoc": "xiaomi-car/xem-truoc/yu7-1.jpg",
+          "dungLuong": 324904
+        },
+        {
+          "id": "xiaomi-car-yu7-2",
+          "ten": "YU7 2",
+          "anh": "xiaomi-car/yu7-2.jpg",
+          "xemTruoc": "xiaomi-car/xem-truoc/yu7-2.jpg",
+          "dungLuong": 191329
+        },
+        {
+          "id": "xiaomi-car-yu7-3",
+          "ten": "YU7 3",
+          "anh": "xiaomi-car/yu7-3.jpg",
+          "xemTruoc": "xiaomi-car/xem-truoc/yu7-3.jpg",
+          "dungLuong": 193508
+        }
+      ]
     }
   ]
 }
